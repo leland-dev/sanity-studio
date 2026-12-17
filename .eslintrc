@@ -81,6 +81,7 @@
       { "fixStyle": "inline-type-imports", "disallowTypeAnnotations": false },
     ],
     "@typescript-eslint/no-non-null-assertion": "error",
+    "import/no-unresolved": ["error", { "ignore": ["^sanity/"] }],
   },
   "settings": {
     "react": {

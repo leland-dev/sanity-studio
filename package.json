@@ -24,13 +24,13 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/table": "^1.1.2",
-    "@sanity/vision": "^3.78.1",
+    "@sanity/table": "^2.0.1",
+    "@sanity/vision": "^4.22.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-icons": "^5.5.0",
     "react-is": "^18.3.1",
-    "sanity": "^3.78.1",
+    "sanity": "^4.22.1",
     "sanity-plugin-tags": "^2.1.1",
     "styled-components": "^6.1.8"
   },
@@ -56,12 +56,24 @@
     "sanity-codegen": "^0.9.8",
     "typescript": "^5.7.2"
   },
+  "resolutions": {
+    "sanity/**/glob": "^14.0.6",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.8",
+    "**/@oclif/core/minimatch": "^11.0.8",
+    "**/css-what": "^8.1.0",
+    "**/i18next": "^26.7.2",
+    "**/zod": "^4.6.6",
+    "**/@sanity/uuid/uuid": "^11.1.1",
+    "**/loader-utils": "^1.4.2",
+    "**/postcss": "^8.5.23",
+    "**/@sanity/export": "^7.1.1"
+  },
   "config": {
     "commitizen": {
       "path": "@commitlint/cz-commitlint"
     }
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.12.0"
   }
 }
